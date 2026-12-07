@@ -150,6 +150,7 @@ the interface and every implementation found across the platform.
 | Repo | Implementation |
 |------|---------------|
 | api | `ScreeningOrchestrator` |
+| ras-adapter | `OutcomeRecorder` |
 | runtime | `CbrCaseRetainObserver` |
 | runtime-core | `ImprovementOutcomeEventCapture` |
 | runtime-core | `NoOpCaseOutcomeObserver` |
@@ -586,7 +587,6 @@ the interface and every implementation found across the platform.
 | kafka-observer | `KafkaMessageObserver` |
 | kafka-observer-spring | `SpringKafkaMessageObserver` |
 | notification-bridge-core | `NotificationBridgeObserverCore` |
-| runtime | `GovernanceActMatchingObserver` |
 | runtime | `PeerReviewAutoTrigger` |
 | runtime | `PeerReviewResponseHandler` |
 | runtime-core | `InProcessMessageBus` |
